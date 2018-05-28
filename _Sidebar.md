@@ -2,26 +2,26 @@
 * Home
 
 **Technique Documentation**
-* GoGo
-* Extended Reach
-* 3D Bubble Cursor
-* PRISM
-* Hook
-* Image-Plane pointing
-* Flashlight
-* Fishing Reel
-* Aperture Selection
-* Sphere-casting
-* Bend Cast
-* Depth Ray
-* Absolute and Relative Mapping
-* World-In-Miniature
-* Spindle
-* Spindle + Wheel
-* Flexible Pointer
-* Homer
-* Scaled-World grab
-* Serial selection mode
-* SQUAD
-* Expand
-* Double Bubble
+* [GoGo](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/GoGo)
+* [Extended Reach](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Extended-Reach)
+* [3D Bubble Cursor](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/3D-Bubble-Cursor)
+* [PRISM](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/PRISM)
+* [Hook](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Hook)
+* [Image-Plane pointing](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Image-Plane-Pointing)
+* [Flashlight](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Flashlight)
+* [Fishing Reel](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Fishing-Reel)
+* [Aperture Selection](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Aperture-Selection)
+* [Sphere-casting](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Sphere-Casting)
+* [Bend Cast](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Bend-Cast)
+* [Depth Ray](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Depth-Ray)
+* [Absolute and Relative Mapping](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Absolute-and-Relative-Mapping)
+* [World-In-Miniature](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/World-In-Minature)
+* [Spindle](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Spindle)
+* [Spindle + Wheel](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Spindle---Wheel)
+* [Flexible Pointer](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Flexible-Pointer)
+* [Homer](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Homer)
+* [Scaled-World grab](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Scaled-World-Grab)
+* [Serial selection mode](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Serial-Selection-Mode)
+* [SQUAD](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/SQUAD)
+* [Expand](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Expand)
+* [Double Bubble](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Double-Bubble)
