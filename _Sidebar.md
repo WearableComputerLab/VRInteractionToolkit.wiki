@@ -1,5 +1,5 @@
 **Wiki**
-* Home
+* [Home](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki)
 
 **Technique Documentation**
 * [GoGo](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/GoGo)
