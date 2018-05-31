@@ -13,6 +13,7 @@
 * [Flexible Pointer](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Flexible-Pointer)
 * [Spindle](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Spindle)
 * [Spindle + Wheel](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Spindle---Wheel)
+* [iSith](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/iSith)
 * [3D Bubble Cursor](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/3D-Bubble-Cursor)
 * [Image-Plane pointing](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Image-Plane-Pointing)
 * [Fishing Reel](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Fishing-Reel)
