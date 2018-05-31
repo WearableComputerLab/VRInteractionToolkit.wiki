@@ -4,6 +4,9 @@ Blahblahblahblah
 
 Source paper of the technique:
 
+Ortega, M. (2013). “Hook: Heuristics for Selecting 3D Moving Objects in Dense Target Environments.”
+Proceedings of the 2013 IEEE Symposium on 3D User Interfaces (3DUI), 119–122.
+
 ***
 
 **Use as prefab**
