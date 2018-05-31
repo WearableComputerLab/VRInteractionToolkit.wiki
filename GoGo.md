@@ -8,7 +8,10 @@ Relevant paper of the technique we are creating:
 
 Poupyrev, Ivan & Billinghurst, Mark & Weghorst, Suzanne & Ichikawa, Tadao. (1998). The Go-Go Interaction Technique: Non-linear Mapping for Direct Manipulation in VR. Proc. of UIST'96.
 
+**Our implementation**
 
+Our implementation of this technique in unity follows the papers method exactly as there was plenty of information describing how this technique was built with no technical limitations. 
+To do it we utilized a "Shadow controller" for each hand which matches the position/rotation of the real controller positions. These shadow controllers would then steal the model of the real controllers and take the place as the visible hands. It then utilizes the non-linear mapping function to make the go-go work.
 ***
 
 **Use as prefab**
