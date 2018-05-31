@@ -4,8 +4,6 @@ Blahblahblahblah
 
 **Source paper of the technique:**
 
-Source paper of the technique:
-
 ***
 
 **Use as prefab**
