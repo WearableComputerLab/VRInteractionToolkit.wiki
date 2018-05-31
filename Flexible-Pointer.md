@@ -2,6 +2,7 @@
 
 Blahblahblahblah
 
+Source paper of the technique:
 
 Olwal, Alex & Feiner, Steven. (2012). The Flexible Pointer: An Interaction Technique for Augmented and Virtual Reality. 
 
