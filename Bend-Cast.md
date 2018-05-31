@@ -3,6 +3,7 @@
 Blahblahblahblah
 
 **Source paper(s) of the technique:**
+
 Riege, K., T. Holtkamper, G. Wesche, and B. Frohlich (2006). “The Bent Pick Ray: An Extended Pointing
 Technique for Multi-User Interaction.” Proceedings of the 2006 IEEE Symposium on 3D User
 Interfaces (3DUI ‘06), 62–65.
