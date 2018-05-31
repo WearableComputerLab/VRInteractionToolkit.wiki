@@ -8,21 +8,31 @@ Relevant paper of the technique we are creating:
 
 Poupyrev, Ivan & Billinghurst, Mark & Weghorst, Suzanne & Ichikawa, Tadao. (1998). The Go-Go Interaction Technique: Non-linear Mapping for Direct Manipulation in VR. Proc. of UIST'96.
 
+
+***
+
 **Use as prefab**
 
 _HTC VIVE:_
 
 _OCULUS:_
 
+***
+
 **Use by manually attaching**
 
+***
 
 **Inspector parameters**
 
+***
 
 **Class methods**
 
+***
+
 **Test scenes**
 
-**Example scenes**
+***
 
+**Example scenes**
