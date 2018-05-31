@@ -4,11 +4,8 @@ Blahblahblahblah
 
 **Source paper of the technique**
 
-_(Cannot find source paper). Description in:_
-
-LaViola, J, Kruijff, E, McMahan, R, Bowman, D & Poupyrev, I 2017, 3D user interfaces, Addison-Wesley, Boston, p. 276.
-
-They reference: (Liang and Green 1994)
+Liang, J., and M. Green (1994). “JDCAD: A Highly Interactive 3D Modeling System.” Computers and
+Graphics 18(4): 499–506.
 
 ***
 
