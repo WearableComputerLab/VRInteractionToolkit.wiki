@@ -1,6 +1,7 @@
 **Overview**
 
-Blahblahblahblah
+PRISM allows a user to accurately manipulate objects with high precision. After selecting an object a user can precisely move with slow hand movements which are then scaled down relatively. This scale is independent on each of the axis (x,y,z). If a user speeds up their movement the object will "catch" up to the hand and 1 to 1 with it.
+PRISM also allows this scaling to be applied to the rotation axis to allow high precision in 6DOF.
 
 
 **Source paper of the technique:**
