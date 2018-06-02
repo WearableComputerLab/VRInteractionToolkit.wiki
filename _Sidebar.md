@@ -1,5 +1,6 @@
 **Wiki**
 * [Home](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki)
+* [Technique Categories](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Technique-Categories)
 
 **Hand Grasping**
 * [GoGo](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/GoGo)
