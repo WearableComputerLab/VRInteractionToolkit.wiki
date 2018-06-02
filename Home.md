@@ -16,6 +16,8 @@ Our techniques are broken up into four different metaphor categories:
 
 Go-Go
 
+Extended Reach
+
 ### _Enhanced Grasping_
 
 3D Bubble Cursor
@@ -78,6 +80,8 @@ Flexible Pointer
 HOMER
 
 Scaled-World Grab
+
+Serial Selection Mode
 
 ### _Progressive refinement_
 
