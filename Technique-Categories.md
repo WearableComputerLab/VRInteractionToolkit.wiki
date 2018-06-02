@@ -1,4 +1,5 @@
 There are five different types of selection techniques which we have implemented in this project:
+
 **Grasping:** Which involves the user grasping and interacting with objects using their virtual hands.
 
 **Pointing:** Which involves the user selecting and interaction objects beyond the area of the users reach simply by pointing at them.
