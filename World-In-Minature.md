@@ -2,6 +2,8 @@
 
 Blahblahblahblah
 
+![Alt Text](https://im2.ezgif.com/tmp/ezgif-2-17a0a9b672.gif)
+
 **Source paper of the technique:**
 
 ***
