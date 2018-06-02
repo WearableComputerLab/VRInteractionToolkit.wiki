@@ -11,7 +11,7 @@ Our techniques are broken up into four different metaphor categories:
 ## **Grasping**
 
 
-# _Hand Grasping techniques_
+### # _Hand Grasping techniques_
 
 
 Go-Go
