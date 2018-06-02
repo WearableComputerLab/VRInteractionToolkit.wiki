@@ -5,7 +5,7 @@ This wiki also displays the documentation for each technique linked to separate 
 
 
 # **About our techniques**
-Our techniques are broken up into four different metaphor categories:
+Our techniques are broken up into five different metaphor categories:
 **Grasping**, **Pointing**, **Indirect**, **Bimanual**, **Hybrid**
 
 ## **Grasping**
