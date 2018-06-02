@@ -1,6 +1,6 @@
 **Overview**
 
-Blahblahblahblah
+The Depth Ray designed by Grossman and Balakrishnan 2006; Vanacken et al. 2007 is a 3D pointer enhancement which consists of a depth marker (In our implementation we've chosen this to be a 3D black cube) that is able to determine the closest object when multiple ojbects are intersected by the pointing vector.
 
 Current implementation of Depth Ray as of 2/06/2018
 (NOTE: This may be modified/changed later)
