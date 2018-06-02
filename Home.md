@@ -10,8 +10,6 @@ Our techniques are broken up into five different metaphor categories:
 
 https://www.amazon.com/3D-User-Interfaces-Practice-Usability/dp/0134034325
 
- Chapter 7, pgs 
-
 ## **Grasping**
 
 
