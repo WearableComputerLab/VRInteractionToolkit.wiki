@@ -11,7 +11,7 @@
 * [PRISM](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/PRISM)
 * [Hook](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Hook)
 
-**Pointing**
+### **Pointing**
 * [Image-Plane pointing](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Image-Plane-Pointing)
 * [Fishing Reel](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Fishing-Reel)
 
