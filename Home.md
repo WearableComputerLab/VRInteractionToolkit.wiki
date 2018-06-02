@@ -6,7 +6,9 @@ This wiki also displays the documentation for each technique linked to separate 
 
 # **About our techniques**
 Our techniques are broken up into five different metaphor categories:
-**Grasping**, **Pointing**, **Indirect**, **Bimanual**, **Hybrid**
+**Grasping**, **Pointing**, **Indirect**, **Bimanual**, **Hybrid**. The selection techniques which we have implemented in this project were found in the textbook '3D User Interfaces theory and practice' (LaViola, J., Kruijff, E., McMahan, R., Bowman, D. and Poupyrev, I)  2nd Edition, Chapter 7, pgs 256-315.
+
+ Chapter 7, pgs 
 
 ## **Grasping**
 
