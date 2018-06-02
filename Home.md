@@ -9,15 +9,20 @@ Our techniques are broken up into four different metaphor categories:
 **Grasping**, **Pointing**, **Indirect**, **Bimanual**, **Hybrid**
 
 **Grasping**
+
+
 Hand Grasping techniques
 -Go-Go
 
 Enhanced Grasping
+
 -3D Bubble Cursor
 -PRISM
 -Hook
 
 **Pointing**
+
+
 -Simple Ray-casting (Although not directly included as a technique, multiple techniques of our techniques use this feature)
 -Fishing Reel
 -Image-plane pointing
