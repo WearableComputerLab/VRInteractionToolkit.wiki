@@ -33,7 +33,9 @@ Enhanced Pointing
 -Absolute and relative mapping
 
 **Indirect**
--World in miniature
+
+
+World in miniature
 
 **Bimanual**
 
