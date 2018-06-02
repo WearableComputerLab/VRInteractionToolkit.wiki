@@ -2,7 +2,6 @@
 
 Blahblahblahblah
 
-GIF Test
 ![Alt Text](https://im2.ezgif.com/tmp/ezgif-2-0cdbd8f54a.gif)
 
 **Source paper of the technique:**
