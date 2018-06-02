@@ -25,7 +25,7 @@
 * [Depth Ray](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Depth-Ray)
 * [Absolute and Relative Mapping](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Absolute-and-Relative-Mapping)
 
-**Indirect**
+### **Indirect**
 * [World-In-Miniature](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/World-In-Minature)
 
 **Symmetric Bi-manual**
@@ -36,7 +36,7 @@
 * [Spindle + Wheel](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Spindle---Wheel)
 * [Flexible Pointer](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Flexible-Pointer)
 
-**Hybrid**
+### **Hybrid**
 * [Homer](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Homer)
 * [Scaled-World grab](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Scaled-World-Grab)
 * [Serial selection mode](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Serial-Selection-Mode)
