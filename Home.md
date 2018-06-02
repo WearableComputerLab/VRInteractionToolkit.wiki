@@ -11,12 +11,12 @@ Our techniques are broken up into four different metaphor categories:
 ## **Grasping**
 
 
-### # _Hand Grasping techniques_
+### _Hand Grasping techniques_
 
 
 Go-Go
 
-_Enhanced Grasping_
+### _Enhanced Grasping_
 
 3D Bubble Cursor
 
@@ -24,7 +24,7 @@ PRISM
 
 Hook
 
-**Pointing**
+## **Pointing**
 
 
 Simple Ray-casting (Although not directly included as a technique, multiple techniques of our techniques use this feature)
@@ -33,7 +33,7 @@ Fishing Reel
 
 Image-plane pointing
 
-_Volume-based Pointing_
+### _Volume-based Pointing_
 
 
 Flashlight
@@ -42,7 +42,7 @@ Aperture selection
 
 Sphere-casting
 
-_Enhanced Pointing_
+### _Enhanced Pointing_
 
 
 Bendcast
@@ -51,35 +51,35 @@ Depth Ray
 
 Absolute and relative mapping
 
-**Indirect**
+## **Indirect**
 
 
 World in miniature
 
-**Bimanual**
+## **Bimanual**
 
-_Symmetric Bi-manual Techniques_
+### _Symmetric Bi-manual Techniques_
 
 
 Spindle
 
 iSith
 
-_Asymmetric Bi-manual Techniques_
+### _Asymmetric Bi-manual Techniques_
 
 
 Spindle + Wheel
 
 Flexible Pointer
 
-**Hybrid**
+## **Hybrid**
 
 
 HOMER
 
 Scaled-World Grab
 
-_Progressive refinement_
+### _Progressive refinement_
 
 
 SQUAD
