@@ -11,10 +11,12 @@ Our techniques are broken up into four different metaphor categories:
 **Grasping**
 
 
-Hand Grasping techniques
+_Hand Grasping techniques_
+
+
 -Go-Go
 
-Enhanced Grasping
+_Enhanced Grasping_
 
 -3D Bubble Cursor
 -PRISM
