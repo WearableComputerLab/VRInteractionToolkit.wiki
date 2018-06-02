@@ -1,4 +1,4 @@
-There are five different types of selection techniques which we have implemented in this project:
+Our selection techniques are broken up into five different metaphor categories:
 
 **Grasping:** Which involves the user grasping and interacting with objects using their virtual hands.
 
