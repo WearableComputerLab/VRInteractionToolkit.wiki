@@ -8,10 +8,10 @@ This wiki also displays the documentation for each technique linked to separate 
 Our techniques are broken up into four different metaphor categories:
 **Grasping**, **Pointing**, **Indirect**, **Bimanual**, **Hybrid**
 
-**Grasping**
+## **Grasping**
 
 
-_Hand Grasping techniques_
+# _Hand Grasping techniques_
 
 
 Go-Go
