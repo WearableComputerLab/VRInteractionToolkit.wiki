@@ -1,6 +1,6 @@
 **Overview**
 
-Blahblahblahblah
+The Double Bubble is an extension of the 3D Bubble Cursor (see [3D Bubble Cursor Page] (https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/3D-Bubble-Cursor)
 
 Current implementation of Double Bubble as of 3/06/2018
 (NOTE: This may be modified/changed later)
