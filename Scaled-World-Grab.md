@@ -4,7 +4,7 @@ Blahblahblahblah
 
 Current implementation of Scaled-World Grab as of 2/06/2018
 (NOTE: This may be modified/changed later)
-![Alt Text](https://i.imgur.com/RKxwFRf.gifv)
+![Alt Text](https://i.imgur.com/RKxwFRf.mp4)
 
 **Source paper of the technique:**
 
