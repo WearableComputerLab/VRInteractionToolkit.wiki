@@ -2,6 +2,10 @@
 
 The Fishing Reel technique is a pointing technique extension of Ray-Casting developed by Bowman and Hodges (1997). Much like Ray-Casting, the Fishing Reel technique uses a virtual ray which the user points at virtual objects to select them. After selection, the user is able to reel an object back and forth using an input mechanism. In our implementation, we use the HTC Vive touchpad and Oculus Rift joysticks to control the distance of the object.
 
+Current implementation of Fishing Reel as of 3/06/2018
+(NOTE: This may be modified/changed later)
+![Alt Text](https://i.imgur.com/mgUbGvu.gif)
+
 **Source paper of the technique:**
 
 ***
