@@ -2,6 +2,8 @@
 
 Flexible pointer is an extension of the ray cast. It allows the user to manipulate and bend the projected ray to select obscured objects. It utilises two controllers to control it and the curvature is based on a quadratic bezier curve. 
 
+![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/FlexiblePointer.gif)
+
 The quadratic bezier curve utilizes two positions and a control point as shown below:
 ![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/Flexible%20pointer%20-%20Olwal%2C%20Alex%20%26%20Feiner%2C%20Steven.%20(2012).png)
 
