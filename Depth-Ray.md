@@ -4,7 +4,7 @@ The Depth Ray designed by Grossman and Balakrishnan 2006; Vanacken et al. 2007 i
 
 Current implementation of Depth Ray as of 2/06/2018
 (NOTE: This may be modified/changed later)
-![Alt Text](https://imgur.com/JXV4BX0)
+![Alt Text](https://i.imgur.com/JXV4BX0.gif)
 
 **Source paper of the technique:**
 
