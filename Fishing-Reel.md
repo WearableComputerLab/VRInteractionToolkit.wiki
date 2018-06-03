@@ -4,6 +4,7 @@ The Fishing Reel technique is a pointing technique extension of Ray-Casting deve
 
 Current implementation of Fishing Reel as of 3/06/2018
 (NOTE: This may be modified/changed later)
+
 ![Alt Text](https://i.imgur.com/mgUbGvu.gif)
 
 **Source paper of the technique:**
