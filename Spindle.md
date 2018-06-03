@@ -1,6 +1,12 @@
 **Overview**
 
-Blahblahblahblah
+This technique simulates a virtual spindle controlled using two of the VR controllers. The center point of the spindle midpoint of the line between the controllers is the interaction point. Once you select and object both controllers can be moved to manipulate it. As stated by the paper this allows 3-DOF translations.
+
+**Manipulations allowed**
+
+1. Moving the object while holding
+2. Rotating the yaw and roll of the object by rotating the hands relative to eachother
+3. By changing the distance between the controllers while holding the object you can scale and change the size of the object.
 
 **Source paper(s) of the technique:**
 
