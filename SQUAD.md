@@ -2,7 +2,7 @@
 
 Blahblahblahblah
 
-![Alt Text](https://im2.ezgif.com/tmp/ezgif-2-0cdbd8f54a.gif)
+![Alt Text](https://i.imgur.com/8jLB20P.gif)
 
 **Source paper of the technique:**
 
