@@ -29,11 +29,11 @@ _OCULUS:_
 
 **Class methods**
 
-FindClosestObjects() - Loops through the interactable GameObjects within the scene, stores them into a 2 Dimensional array. The 2D array is used to store the gameObjects distances as well as keep track of their index. ex [0][0] would return objects distance, [0][1] would return objects index. Using Linq, the 2D array is sorted based on the closest distance.
+**FindClosestObjects()** - Loops through the interactable GameObjects within the scene, stores them into a 2 Dimensional array. The 2D array is used to store the gameObjects distances as well as keep track of their index. ex [0][0] would return objects distance, [0][1] would return objects index. Using Linq, the 2D array is sorted based on the closest distance.
 
-PadScrolling() - Used to track the axis of the users finger on the touchpad.
+**PadScrolling()** - Used to track the axis of the users finger on the touchpad.
 
-moveCursorPosition() - Increases or decreases the extension of the users cursor in the scene.
+**moveCursorPosition()** - Increases or decreases the extension of the users cursor in the scene.
 
 ***
 
