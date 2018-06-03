@@ -1,6 +1,8 @@
 **Overview**
 
-Blahblahblahblah
+The iSith technique utilises both VR controllers. A laser is projected from each controller and then the interaction point is located at point with the shortest distance between each of those lasers. This is calculated by finding the nearest points between two skew vectors and calculating the midpoint between them.
+
+Objects can then selected or manipulated using the interaction point
 
 **Source paper of the technique:**
 
