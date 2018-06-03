@@ -2,7 +2,7 @@
 
 An overview of the spindle is linked [here](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Spindle).
 
-The Spindle + Wheel has the same functionality as the Spindle except it allows you to also rotate the pitch of a selection object. This is achieved by twisting the chosen dominate hand/controller which will in turn rotate the pitch of the object.
+The Spindle + Wheel has the same functionality as the Spindle except it allows you to also rotate the pitch of the selected object. This is achieved by twisting the chosen dominate hand/controller which will in turn rotate the pitch of the object.
 
 **Manipulations allowed**
 
