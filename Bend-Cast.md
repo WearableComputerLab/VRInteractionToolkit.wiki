@@ -2,6 +2,8 @@
 
 Blahblahblahblah
 
+![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/BendCast.gif)
+
 **Source paper(s) of the technique:**
 
 Riege, K., T. Holtkamper, G. Wesche, and B. Frohlich (2006). “The Bent Pick Ray: An Extended Pointing
