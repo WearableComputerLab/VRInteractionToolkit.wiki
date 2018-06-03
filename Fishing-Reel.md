@@ -24,6 +24,12 @@ _OCULUS:_
 
 **Class methods**
 
+reelObject(GameObject obj) - Parameter obj is the object which has been selected using a simple ray-casting technique. The object will be able to be reeled back and forth based on the users touchpad input.
+
+PickupObject(GameObject obj) - Parameter obj is the object which is intersecting the virtual ray. When pulling the trigger, the object attaches to the controller allowing the user to manipulate the object. Pulling the trigger again, will then release the object.
+
+ShowLaser(RaycastHit hit) - RaycastHit hit is the object which is being hit by the laser. This method Generates the position and scale of the laser based on the position of the controller, and targeted object.
+
 ***
 
 **Test scenes**
@@ -31,3 +37,5 @@ _OCULUS:_
 ***
 
 **Example scenes**
+
+FishingReelScene 1 - A simple scene which consists of some 3D objects in a non-dense environment
