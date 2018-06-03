@@ -2,6 +2,11 @@
 
 Blahblahblahblah
 
+Current implementation of Sphere-Casting as of 3/06/2018
+(NOTE: This may be modified/changed later)
+
+![Alt Text](https://i.imgur.com/7wBns1H.gif)
+
 **Source paper of the technique:**
 
 ***
