@@ -20,13 +20,6 @@ To do it we utilized a "Shadow controller" for each hand which matches the posit
 This technique has an option to be utilized purely for selection (Adding selected Item to an array).
 A toggle option to allow the go-go pick up and manipulate objects is available (Set on as default).
 
-***
-
-**Important Information**
-
-Objects to pick up must be of layer 8.
-
-***
 
 **Use by manually attaching**
 
