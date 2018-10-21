@@ -22,11 +22,9 @@ A toggle option to allow the go-go pick up and manipulate objects is available (
 
 ***
 
-**Use as prefab**
+**Important Information**
 
-_HTC VIVE:_
-
-_OCULUS:_
+Objects to pick up must be of layer 8.
 
 ***
 
