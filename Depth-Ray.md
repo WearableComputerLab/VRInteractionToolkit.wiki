@@ -7,6 +7,13 @@ Current implementation of Depth Ray as of 2/06/2018
 ![Alt Text](https://i.imgur.com/JXV4BX0.gif)
 
 **Source paper of the technique:**
+Grossman, T., and R. Balakrishnan (2006). “The Design and Evaluation of Selection Techniques for
+3D Volumetric Displays.” Proceedings of the 19th Annual ACM Symposium on User Interface
+Software and Technology (UIST ‘06), 3–12.
+
+Vanacken, L., T. Grossman, and K. Coninx (2007). Exploring the effects of environment density and
+target visibility on object selection in 3D virtual environments. Proceedings of the 2007 IEEE
+Symposium on 3D User Interfaces (3DUI ‘07), IEEE, 117–124.
 
 ***
 
