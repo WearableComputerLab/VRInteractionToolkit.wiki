@@ -8,7 +8,6 @@
 
 **Hand Grasping**
 * [GoGo](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/GoGo)
-* [Extended Reach](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Extended-Reach)
 
 **Enhanced Grasping**
 * [3D Bubble Cursor](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/3D-Bubble-Cursor)
