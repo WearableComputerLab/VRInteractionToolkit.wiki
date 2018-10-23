@@ -9,6 +9,10 @@ Current implementation of Sphere-Casting as of 3/06/2018
 
 **Source paper of the technique:**
 
+Kopper, R., F. Bacim, and D. Bowman (2011). “Rapid and Accurate 3D Selection by Progressive
+Refinement.” Proceedings of the 2011 IEEE Symposium on 3D User Interfaces (3DUI ‘11), 67–
+74.
+
 ***
 
 **Use as prefab**
