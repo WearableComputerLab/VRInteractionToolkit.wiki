@@ -9,6 +9,10 @@ Current implementation of HOMER as of 3/06/2018
 
 **Source paper of the technique:**
 
+Bowman, D., and L. Hodges (1997). “An Evaluation of Techniques for Grabbing and Manipulating
+Remote Objects in Immersive Virtual Environments.” Proceedings of the 1997 ACM Symposium
+on Interactive 3D Graphics (I3D ‘97), 35–38.
+
 ***
 
 **Use as prefab**
