@@ -8,6 +8,7 @@ Framing hands utilizes a similar method and illusion to sticky finger except tha
 
 
 **Source paper of the technique:**
+
 Pierce, J., A. Forsberg, M. Conway, S. Hong, R. Zeleznik, and M. Mine (1997). “Image Plane
 Interaction Techniques in 3D Immersive Environments.” Proceedings of the 1997 ACM
 Symposium on Interactive 3D Graphics (I3D ‘97), 39–44
