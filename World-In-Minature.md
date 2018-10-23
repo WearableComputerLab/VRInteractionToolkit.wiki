@@ -8,6 +8,10 @@ Current implementation of World In Miniature as of 2/06/2018
 
 **Source paper of the technique:**
 
+Stoakley, R., M. Conway, and R. Pausch (1995). “Virtual Reality on a WIM: Interactive Worlds in
+Miniature.” Proceedings of the 1995 ACM Conference on Human Factors in Computing Systems
+(CHI ‘95), 265–272.
+
 ***
 
 **Use as prefab**
