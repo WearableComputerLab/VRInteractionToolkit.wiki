@@ -9,7 +9,7 @@ The quadratic bezier curve utilizes two positions and a control point as shown b
 
 * Position 1 is controlled via one VR controller which the laser will project from.
 * Position 2 is controller via the other VR controller which you point ahead of yourself.
-* The position of the control point is manipulated by the intersection of two vectors pointing out of each controller. 
+* The position of the control point is manipulated by the location of the users finger on the touch pads of each controller.
 * A scaling factor can be set to configure how far you want the pointer to be able to reach.
 
 **This may be changed later**
