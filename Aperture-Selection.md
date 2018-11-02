@@ -19,7 +19,7 @@ To manually attach the Aperture Selection to the Camerarig VR components if the 
     * Camera head onto Headset tracked Obj
 * Drag onto Aperture Selection Selector script:
     * The same dominate controller onto The Controller
-
+* Drag the Dominate controller onto the controller in Aperature selection Controller script
 ***
 
 **Inspector parameters**
