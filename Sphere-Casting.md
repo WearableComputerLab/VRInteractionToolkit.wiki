@@ -18,18 +18,20 @@ Refinement.” Proceedings of the 2011 IEEE Symposium on 3D User Interfaces (3DU
 **Use by manually attaching**
 
 To manually attach the Sphere Casting to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto Sphere Casting script:
+    * Controller left and right onto Controller left and right
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For Sphere Casting Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Laser Prefab | Laser | The laser projected from the remtoe
+Interaction Type | Selection | When set to manipulation sphere casting can move all objects within it via parenting. 
+Controller Picked | Right_Controller | The controller this technique uses
 
 ***
 
@@ -41,4 +43,4 @@ One | Two | Three
 **Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/TechniqueExampleScenes/Scenes/SphereExample
