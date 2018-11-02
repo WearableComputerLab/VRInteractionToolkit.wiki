@@ -68,10 +68,6 @@ Point of Interaction | InteractionPoint | Shows a dot in between the hands that 
 Laser Prefab | InvisLaser | Laser showing where framinghand is aiming
 Last Selected Object | None | The last selected object by framinghand 
 
-***
-
-**Class methods**
-
 
 ***
 
