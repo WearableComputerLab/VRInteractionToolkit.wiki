@@ -12,21 +12,24 @@ Stoakley, R., M. Conway, and R. Pausch (1995). “Virtual Reality on a WIM: Inte
 Miniature.” Proceedings of the 1995 ACM Conference on Human Factors in Computing Systems
 (CHI ‘95), 265–272.
 
-***
-
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
 
 ***
 
 **Use by manually attaching**
 
+To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto x script:
+    * blah
+
 ***
 
 **Inspector parameters**
+
+For x Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+One | Two | Three
 
 ***
 
@@ -39,3 +42,6 @@ _OCULUS:_
 ***
 
 **Example scenes**
+
+Major example scene under:
+* Assets/
