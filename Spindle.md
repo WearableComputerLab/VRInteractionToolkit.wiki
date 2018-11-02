@@ -22,9 +22,9 @@ Symposium on 3D User Interfaces (3DUI 2012), 117–124.
 
 **Use by manually attaching**
 
-To manually attach the Spindle to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+To manually attach the Spindle to the Camerarig VR components if the auto-attach fails:
+* Drag onto Spindle script:
+    * Left and Right VR Cotnrollers ont TrackedObj 1 and TrackedObj 2
 
 ***
 
@@ -34,7 +34,7 @@ For x Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Spindle and Wheel | False | When enabled the Spindle and Wheel technique will activate allowing rotation on the pitch axis. More information [here](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Spindle---Wheel).
 
 ***
 
