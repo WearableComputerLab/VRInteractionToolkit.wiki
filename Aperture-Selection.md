@@ -13,7 +13,7 @@ Environments. Proceedings of the 1996 ACM Symposium on User Interface Software a
 
 **Use by manually attaching**
 
-To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the Aperture Selection to the Camerarig VR components if the auto-attach fails for each hand:
 * Drag onto x script:
     * blah
 
