@@ -12,7 +12,7 @@ Cashion, J., C. Wingrave, and J. LaViola (2012). “Dense and Dynamic 3D Selecti
 
 **Use by manually attaching**
 
-To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the SQUAD to the Camerarig VR components if the auto-attach fails for each hand:
 * Drag onto x script:
     * blah
 
