@@ -45,18 +45,15 @@ Distance from head to chest | 0.3 | GoGo extension is from the chest. This is th
 Extension variable | 10 | The higher the extension variable the further the GoGo will extend at a full arm extension.
 
 For left and right hand GrabObject
-* Interaction Layers (Default: PickableObject)
-    * The layers that the technique can interact with
-* Interaction Type ( Default: Manipulation)
-    * When set to manipulation GoGo can move objects via fixed joints. When pure selection it will just send an event that it has selected and place the object into a public variable.
-* Selection 
-    * The publicly accessible variable showing which object is selected.
-* Selected Object()
-    * Event Invoked when an object is selected
-* Hovered()
-    * event Invoked when an object is hovered over
-* UnHovered()
-    * Event Invoked when an object ceases being hovered over
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Interaction Type | Manipulation | When set to manipulation GoGo can move objects via fixed joints. When pure selection it will just send an event that it has selected and place the object into a public variable.
+Selection | None | The publicly accessible variable showing which object is selected.
+Selected Object() | Empty | Event Invoked when an object is selected
+Hovered() | Empty |  Event Invoked when an object is hovered over
+UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
 ***
 
