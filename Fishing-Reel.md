@@ -13,21 +13,24 @@ Bowman, D., and L. Hodges (1997). “An Evaluation of Techniques for Grabbing an
 Remote Objects in Immersive Virtual Environments.” Proceedings of the 1997 ACM Symposium
 on Interactive 3D Graphics (I3D ‘97), 35–38.
 
-***
-
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
 
 ***
 
 **Use by manually attaching**
 
+To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto x script:
+    * blah
+
 ***
 
 **Inspector parameters**
+
+For x Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+One | Two | Three
 
 ***
 
@@ -41,10 +44,10 @@ ShowLaser(RaycastHit hit) - RaycastHit hit is the object which is being hit by t
 
 ***
 
-**Test scenes**
+**Test/Example scenes**
 
-***
+FishingReelScene 1
+* A simple scene which consists of some 3D objects in a non-dense environment
 
-**Example scenes**
-
-FishingReelScene 1 - A simple scene which consists of some 3D objects in a non-dense environment
+Major example scene under:
+* Assets/
