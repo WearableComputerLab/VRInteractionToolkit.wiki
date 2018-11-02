@@ -20,18 +20,34 @@ Graphics 18(4): 499–506.
 **Use by manually attaching**
 
 To manually attach the Flashlight to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto Flashlight script:
+    * Relevant controller onto ObjectAttachedTo and Tracked Obj
+* Drag onto Flashlight Selection
+    * Relevant controller onto TheController
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For Flashlight Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Transparency | 0.5 | The level of transparency the cone volume is
+The Colour | Black | The colour of the cone volume
+
+
+For Flashlight Selection Script 
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Interaction Type | Manipulation | When set to manipulation Flashlight can move objects via fixed joints. When pure selection it will just send an event that it has selected and place the object into a public variable.
+Selection | None | The currently selected object
+Object Hovered Over | None | The object currently hovered over
+Selected Object() | Empty | Event Invoked when an object is selected
+Hovered() | Empty |  Event Invoked when an object is hovered over
+UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
 ***
 
