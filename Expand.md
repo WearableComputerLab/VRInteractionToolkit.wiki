@@ -44,11 +44,6 @@ Selected Material | ItemPickupOutline | Outlines an object with this on selectio
 
 ***
 
-**Class methods**
-
-
-***
-
 **Test/Example scenes**
 Major example scene under:
 * Assets/Technique Example Scenes/Scenes/EXPANDExample
