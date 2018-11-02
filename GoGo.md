@@ -25,10 +25,11 @@ A toggle option to allow the go-go pick up and manipulate objects is available (
 To manually attach the GoGo to the Camerarig VR components if the auto-attach fails:
 For each hand:
 * Drag onto GoGoShadow script: 
-    * the CameraRig onto camerarig
+    * The CameraRig onto camerarig
     * The relevant controller onto "The Controller" and "Tracked Obj"
     * The controller model in the scene under the controller onto the Model
-
+* Drag onto the GrabObject script:
+    * The relevant controller onto the "Tracked Obj"
 ***
 
 **Inspector parameters**
