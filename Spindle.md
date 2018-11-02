@@ -51,11 +51,6 @@ Dropped Object() | Empty | Invoked when object is Dropped
 Hovered() | Empty | Event Invoked when an object is hovered over
 UnHovered() | Empty | Event Invoked when an object ceases being hovered over
 
-
-***
-
-**Class methods**
-
 ***
 
 
