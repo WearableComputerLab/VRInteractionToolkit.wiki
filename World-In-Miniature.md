@@ -42,15 +42,7 @@ Tilt speed | 2 | The speed at which you can rotate Wim via the touchpad
 
 ***
 
-**Class methods**
-
-***
-
-**Test scenes**
-
-***
-
-**Example scenes**
+**Test/Example scenes**
 
 Major example scene under:
 * Assets/Technique Example Scenes/Scenes/WIMExample
