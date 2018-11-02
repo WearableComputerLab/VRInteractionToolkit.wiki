@@ -11,30 +11,32 @@ Current implementation of EXPAND as of 3/06/2018
 
 Kopper, R., F. Bacim, and D. Bowman (2011). “Rapid and Accurate 3D Selection by Progressive Refinement.” Proceedings of the 2011 IEEE Symposium on 3D User Interfaces (3DUI ‘11), 67– 74. 
 
-***
-
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
 
 ***
 
 **Use by manually attaching**
 
+To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto x script:
+    * blah
+
 ***
 
 **Inspector parameters**
+
+For x Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+One | Two | Three
 
 ***
 
 **Class methods**
 
-***
-
-**Test scenes**
 
 ***
 
-**Example scenes**
+**Test/Example scenes**
+Major example scene under:
+* Assets/
