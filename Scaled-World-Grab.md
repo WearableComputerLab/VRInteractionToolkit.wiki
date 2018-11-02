@@ -11,21 +11,24 @@ Current implementation of Scaled-World Grab as of 2/06/2018
 Mine, M. (1997). “ISAAC: A Meta-CAD System for Virtual Environments.” Computer-Aided Design
 29(8): 547–553.
 
-***
-
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
 
 ***
 
 **Use by manually attaching**
 
+To manually attach the Scaled World Grab to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto x script:
+    * blah
+
 ***
 
 **Inspector parameters**
+
+For x Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+One | Two | Three
 
 ***
 
@@ -38,3 +41,6 @@ _OCULUS:_
 ***
 
 **Example scenes**
+
+Major example scene under:
+* Assets/
