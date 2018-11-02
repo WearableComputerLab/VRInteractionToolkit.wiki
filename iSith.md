@@ -14,7 +14,7 @@ Proceedings of the 2006 IEEE Symposium on 3D User Interfaces (3DUI ‘06), 59–
 
 **Use by manually attaching**
 
-To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the iSith to the Camerarig VR components if the auto-attach fails for each hand:
 * Drag onto x script:
     * blah
 
