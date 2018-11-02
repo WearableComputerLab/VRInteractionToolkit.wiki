@@ -13,8 +13,8 @@ Proceedings of the 2013 IEEE Symposium on 3D User Interfaces (3DUI), 119–122.
 **Use by manually attaching**
 
 To manually attach the Hook to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto Hook script:
+    * Relevant Controller onto Tracked Obj
 
 ***
 
@@ -24,7 +24,14 @@ For x Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Interaction Type | Manipulation | When set to manipulation object will jump into hook hand attached via a fixed joint, selection will add the object to an public Variable
+Selection | None | The publicly accessible variable showing which object is selected.
+Check For Newly Spawned | True | When enabled any new objects spawned into the scene will be added to the hooks tracking list
+Currently Hovered | None | Object that will be selected by hook if trigger pressed
+Selected Object() | Empty | Event Invoked when an object is selected
+Hovered() | Empty |  Event Invoked when an object is hovered over
+UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
 ***
 
@@ -35,4 +42,4 @@ One | Two | Three
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/HookExample
