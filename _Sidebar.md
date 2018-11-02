@@ -29,7 +29,7 @@
 * [Absolute and Relative Mapping](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Absolute-and-Relative-Mapping)
 
 ## **Indirect**
-* [World-In-Miniature](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/World-In-Minature)
+* [World-In-Miniature](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/World-In-Miniature)
 
 **Symmetric Bi-manual**
 * [Spindle](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Spindle)
