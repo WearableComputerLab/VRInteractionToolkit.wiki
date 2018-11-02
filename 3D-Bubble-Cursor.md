@@ -54,3 +54,6 @@ y 3D implementation of the bubble cursor, the scene consists of some basic objec
 
 My 3D implementation of the bubble cursor, similar to 3DBubbleCursorTestScene1 the scene consists of some basic objects but instead simulates a more dense environment.
 * 3D Bubble Cursor/Scenes/3DBubbleCursorTestScene2
+
+Major example scene under:
+* Assets/Technique Example Scenes/Scenes/BubbleExample
