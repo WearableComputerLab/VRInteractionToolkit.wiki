@@ -37,21 +37,12 @@ To manually attach the GoGo to the Camerarig VR components if the auto-attach fa
 
 For left and right hand GoGo Shadow:
 
-Parameter        |    Default    |    Description
------------------| ------------- | ---------------
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
 Arm Length calculator | Off | When on the user can calibrate their arm length in-game by pressing down on the touch pad while 
 Arm Length | 0.66 | When the arm length calculator is off, the arm length is manually set in the inspector.
-
-
-For left and right hand GoGo Shadow:
-* Arm Length Calculator (Default: off)
-    * When on the user can calibrate their arm length in-game by pressing down on the touch pad while holding out their arms.
-* Arm Length (Default: 0.66)
-    * When the arm length calculator is off, the arm length is manually set in the inspector.
-* Distance from head to chest (Default: 0.3)
-    * GoGo extension is from the chest. This is the manual distance down from the camera head to calculate chest location.
-* Extension variable (Default: 10)
-    * The higher the extension variable the further the GoGo will extend at a full arm extension.
+Distance from head to chest | 0.3 | GoGo extension is from the chest. This is the manual distance down from the camera head to calculate chest location.
+Extension variable | 10 | The higher the extension variable the further the GoGo will extend at a full arm extension.
 
 For left and right hand GrabObject
 * Interaction Layers (Default: PickableObject)
