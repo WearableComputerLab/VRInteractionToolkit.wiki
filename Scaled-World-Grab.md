@@ -51,4 +51,4 @@ Scale Selected | None | Object selected in scale mode
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/ScaledWorldGrab
