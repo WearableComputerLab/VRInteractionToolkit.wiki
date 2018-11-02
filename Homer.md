@@ -18,19 +18,21 @@ on Interactive 3D Graphics (I3D ‘97), 35–38.
 **Use by manually attaching**
 
 To manually attach the Homer to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto HOMER script:
+    * Drag Left and Right VR Controllers onto Controller left and right
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For HOMER Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
-
+Laser Prefab | Laser | The laser projected out of the controller
+Intractable Layer | PickableObject | The layers that the technique can interact with
+Controller Picked | Right_Controller | The controller that the technique uses
+Hand Prefab | Hand Prefab | Hand that attaches to a selected object
 ***
 
 **Class methods**
