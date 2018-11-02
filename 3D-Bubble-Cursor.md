@@ -38,15 +38,6 @@ Hovered() | Empty | Event Invoked when an object is hovered over
 UnHovered() | Empty | Event Invoked when an object ceases being hovered over
 Cursor speed | 20 | Speed that cursors depth moves
 
-***
-
-**Class methods**
-
-**FindClosestObjects()** - Loops through the interactable GameObjects within the scene, stores them into a 2 Dimensional array. The 2D array is used to store the gameObjects distances as well as keep track of their index. ex [0][0] would return objects distance, [0][1] would return objects index. Using Linq, the 2D array is sorted based on the closest distance.
-
-**PadScrolling()** - Used to track the axis of the users finger on the touchpad.
-
-**moveCursorPosition()** - Increases or decreases the extension of the users cursor in the scene.
 
 ***
 
