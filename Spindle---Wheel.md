@@ -18,30 +18,4 @@ Virtual Environments.” Proceedings of the 2015 IEEE Symposium on 3D User Inter
 133–136.
 
 
-***
-
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
-
-***
-
-**Use by manually attaching**
-
-***
-
-**Inspector parameters**
-
-***
-
-**Class methods**
-
-***
-
-**Test scenes**
-
-***
-
-**Example scenes**
+** Uses same prefab as Spindle with customization. Parameters, code, and sample scenes can be found [here](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Spindle).** 
