@@ -49,4 +49,4 @@ UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/iSithExample
