@@ -33,9 +33,6 @@ Selected Object() | Empty | Event Invoked when an object is selected
 Hovered() | Empty |  Event Invoked when an object is hovered over
 UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
-***
-
-**Class methods**
 
 ***
 
