@@ -35,6 +35,30 @@ To manually attach the GoGo to the Camerarig VR components if the auto-attach fa
 
 **Inspector parameters**
 
+For left and right hand GoGo Shadow:
+* Arm Length Calculator (Default: off)
+    * When on the user can calibrate their arm length in-game by pressing down on the touch pad while holding out their arms.
+* Arm Length (Default: 0.66)
+    * When the arm length calculator is off, the arm length is manually set in the inspector.
+* Distance from head to chest (Default: 0.3)
+    * GoGo extension is from the chest. This is the manual distance down from the camera head to calculate chest location.
+* Extension variable (Default: 10)
+    * The higher the extension variable the further the GoGo will extend at a full arm extension.
+
+For left and right hand GrabObject
+* Interaction Layers (Default: PickableObject)
+    * The layers that the technique can interact with
+* Interaction Type ( Default: Manipulation)
+    * When set to manipulation GoGo can move objects via fixed joints. When pure selection it will just send an event that it has selected and place the object into a public variable.
+* Selection 
+    * The publicly accessible variable showing which object is selected.
+* Selected Object()
+    * Event Invoked when an object is selected
+* Hovered()
+    * event Invoked when an object is hovered over
+* UnHovered()
+    * Event Invoked when an object ceases being hovered over
+
 ***
 
 **Class methods**
