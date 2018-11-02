@@ -36,6 +36,7 @@ To manually attach the GoGo to the Camerarig VR components if the auto-attach fa
 **Inspector parameters**
 
 For left and right hand GoGo Shadow:
+
 Parameter   |    Default    |    Description
 ----------- | ------------- | ---------------
 1           |     2         |      3
