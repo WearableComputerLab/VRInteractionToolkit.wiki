@@ -19,7 +19,7 @@ Real-Time Contextual Analysis.” Proceedings of the 2013 IEEE Symposium on 3D U
 
 **Use by manually attaching**
 
-To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the Bend Cast to the Camerarig VR components if the auto-attach fails for each hand:
 * Drag onto x script:
     * blah
 
