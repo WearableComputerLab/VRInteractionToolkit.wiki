@@ -38,4 +38,4 @@ Triangle Material | TriangleMaterial | Material for quadrant colours
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/SQUADExample
