@@ -17,19 +17,28 @@ Miniature.” Proceedings of the 1995 ACM Conference on Human Factors in Computi
 
 **Use by manually attaching**
 
-To manually attach the World In Miniature to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+To manually attach the World In Miniature to the Camerarig VR components if the auto-attach fails:
+* Drag onto World In Miniature script:
+    * Left and Right VR Controller onto Controller left and right
+    * Camera eye onto Camera head
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For World In Miniature Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+WimActive | false | Shows true when the world in miniature is active
+Ignorable Objects String Array | [CameraRig], Directional Light, background | A list of strings of names of specific types of objects not to be included by world in miniature
+Scale Amount | 20 | The scale setting for the size of the miniaturized world
+Interactable Layers | PickableObject | The layers that the technique can interact with
+Interaction Type | Manipulation_Movement | When set to manipulation Wim can move objects via parenting. When pure selection it will just send an event that it has selected and place the object into a public variable.
+ControllerPicked | Right_Controller | The controller that the world in miniature will appear on
+Selected object | None | The currently Selected object
+Current Object Collided | None | The currently Hovered over object
+Tilt speed | 2 | The speed at which you can rotate Wim via the touchpad
 
 ***
 
@@ -44,4 +53,4 @@ One | Two | Three
 **Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/WIMExample
