@@ -32,7 +32,15 @@ For Depth Ray Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Intractable Layer | PickableObject | The layers that the technique can interact with
+Laser Prefab | Laser | The laser projected out of the cotnroller
+Interaction Type | Manipulation_Movement| When set to manipulation Depth Ray can move objects via parenting. When pure selection it will just send an event that it has selected and place the object into a public variable.
+Controller Picked | Right_Controller | The controller used by the technique
+Selected Object() | Empty | Invoked when object is selected
+Dropped Object() | Empty | Invoked when object is Dropped
+Hovered() | Empty | Event Invoked when an object is hovered over
+UnHovered() | Empty | Event Invoked when an object ceases being hovered over
+Thickness | 0.002 | Thickness of the depth ray
 
 ***
 
@@ -43,4 +51,4 @@ One | Two | Three
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/DepthRayExample
