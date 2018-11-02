@@ -15,7 +15,7 @@ T. Grossman, R. Balakrishnan. [2005] The bubble cursor: enhancing target acquisi
 
 **Use by manually attaching**
 
-To manually attach the 3D Bubble Cursor to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the 3D Bubble Cursor to the Camerarig VR components if the auto-attach fails:
 * Drag onto Bubble Cursor script:
     * Controller right onto controller right
     * Controller left onto controller left
