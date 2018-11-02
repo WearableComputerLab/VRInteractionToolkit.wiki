@@ -13,19 +13,36 @@ Environments. Proceedings of the 1996 ACM Symposium on User Interface Software a
 
 **Use by manually attaching**
 
-To manually attach the Aperture Selection to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+To manually attach the Aperture Selection to the Camerarig VR components if the auto-attach fails:
+* Drag onto Aperture Selection script:
+    * Dominate controller to control aperture depth into ControllerTrackedObj
+    * Camera head onto Headset tracked Obj
+* Drag onto Aperture Selection Selector script:
+    * The same dominate controller onto The Controller
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For Aperture Selection Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Laser Prefab | Laser | Small laser projected from dominate hand to show its the control hand
+Laser Container | Lasercontainer | Place to keep the laser in-game
+Amplification of length | 4 | Amplification of how far the cone volume will reach relative to the distance from domiante controller to head
+
+For Aperture Selection Selector Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Interaction Type | Manipulation | When set to manipulation Aperture selection can move objects via fixed joints. When pure selection it will just send an event that it has selected and place the object into a public variable.
+Selection | None | The currently selected object
+Object Hovered Over | None | The object currently hovered over
+Selected Object() | Empty | Event Invoked when an object is selected
+Hovered() | Empty |  Event Invoked when an object is hovered over
+UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
 ***
 
