@@ -17,7 +17,7 @@ Refinement.” Proceedings of the 2011 IEEE Symposium on 3D User Interfaces (3DU
 
 **Use by manually attaching**
 
-To manually attach the Sphere Casting to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the Sphere Casting to the Camerarig VR components if the auto-attach fails:
 * Drag onto Sphere Casting script:
     * Controller left and right onto Controller left and right
 
