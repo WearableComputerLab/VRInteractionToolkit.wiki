@@ -33,9 +33,6 @@ Laser Prefab | Laser | The laser projected from the remtoe
 Interaction Type | Selection | When set to manipulation sphere casting can move all objects within it via parenting. 
 Controller Picked | Right_Controller | The controller this technique uses
 
-***
-
-**Class methods**
 
 ***
 
