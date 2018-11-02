@@ -16,7 +16,7 @@ Kopper, R., F. Bacim, and D. Bowman (2011). “Rapid and Accurate 3D Selection b
 
 **Use by manually attaching**
 
-To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the Expand to the Camerarig VR components if the auto-attach fails for each hand:
 * Drag onto x script:
     * blah
 
