@@ -24,7 +24,7 @@ To manually attach the Flashlight to the Camerarig VR components if the auto-att
     * Relevant controller onto ObjectAttachedTo and Tracked Obj
 * Drag onto Flashlight Selection
     * Relevant controller onto TheController
-
+* Set Left and Right controller in the flashlight controller script to the Left and Right VR controllers
 ***
 
 **Inspector parameters**
