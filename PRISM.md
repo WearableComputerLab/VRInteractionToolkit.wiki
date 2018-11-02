@@ -10,19 +10,21 @@ S. Frees, G. Kessler and E. Kay, "PRISM interaction for enhancing control in imm
 
 ***
 
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
-
-***
-
 **Use by manually attaching**
+
+To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto x script:
+    * blah
 
 ***
 
 **Inspector parameters**
+
+For x Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+One | Two | Three
 
 ***
 
@@ -30,8 +32,8 @@ _OCULUS:_
 
 ***
 
-**Test scenes**
 
-***
+**Test/Example scenes**
 
-**Example scenes**
+Major example scene under:
+* Assets/
