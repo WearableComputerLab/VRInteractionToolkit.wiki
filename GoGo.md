@@ -20,7 +20,6 @@ To do it we utilized a "Shadow controller" for each hand which matches the posit
 This technique has an option to be utilized purely for selection (Adding selected Item to an array).
 A toggle option to allow the go-go pick up and manipulate objects is available (Set on as default).
 
-
 **Use by manually attaching**
 
 To manually attach the GoGo to the Camerarig VR components if the auto-attach fails:
