@@ -78,4 +78,5 @@ Last Selected Object | None | The last selected object by framinghand
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/ImagePlaneStickyHandsExample
+* Assets/Technique Example Scenes/Scenes/ImagePlaneFramingHandsExample
