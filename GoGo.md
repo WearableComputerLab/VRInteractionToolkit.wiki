@@ -39,7 +39,9 @@ For left and right hand GoGo Shadow:
 
 Parameter   |    Default    |    Description
 ----------- | ------------- | ---------------
-1           |     2         |      3
+Arm Length calculator | Off | When on the user can calibrate their arm length in-game by pressing down on the touch pad while 
+Arm Length | 0.66 | When the arm length calculator is off, the arm length is manually set in the inspector.
+
 
 For left and right hand GoGo Shadow:
 * Arm Length Calculator (Default: off)
