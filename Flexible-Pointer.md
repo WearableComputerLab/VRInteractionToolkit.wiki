@@ -30,11 +30,20 @@ To manually attach the Flexible Pointer to the Camerarig VR components if the au
 
 **Inspector parameters**
 
-For x Script:
+For Flexible Pointer Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Interaction Type | Selection | When selected an object will go into a public variable for the player to use. Currently nothing happens on manipulation.
+Control Point Visible | True | If true a red sphere will indicate the location of the control point that is used to bend the bezier
+Laser Container | Laser | Container for all the lasers generated for the Bezier Curve
+Scale Factor | 2 | The scale of which the Flexible pointer extends past the pointing controller
+Currently Pointing at | None | The currently hovered over object
+Selection | None | The currently selected object
+Selected Object() | Empty | Event Invoked when an object is selected
+Hovered() | Empty |  Event Invoked when an object is hovered over
+UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
 ***
 
