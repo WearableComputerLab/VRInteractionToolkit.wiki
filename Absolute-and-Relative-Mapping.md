@@ -15,16 +15,24 @@ Pointing Tasks.‚Äù International Journal of Human-Computer Studies 68(10): 603‚Ä
 **Use by manually attaching**
 
 To manually attach the ARM to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto ARMLaser script:
+    * Relevant controller onto The controlelr
 
 **Inspector parameters**
 
-For x Script:
+For ARMLaser Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Interaction Type | Selection | When selected an object will go into a public variable for the player to use. Currently nothing happens on manipulation.
+Laser Prefab | Laser | The laser projected from the controller
+The Model | Model | The controller model which is a child of the controller to be cloned when ARM is in use
+Last Selected Object | None | The last selected object by ARM
+Currently Pointing At | None | Object hovered over by ARM
+Selected Object() | Empty | Event Invoked when an object is selected
+Hovered() | Empty |  Event Invoked when an object is hovered over
+UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
 ***
 
@@ -36,4 +44,4 @@ One | Two | Three
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/ARMExample
