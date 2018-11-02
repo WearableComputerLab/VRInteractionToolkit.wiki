@@ -25,6 +25,7 @@ To manually attach the SQUAD to the Camerarig VR components if the auto-attach f
 Uses the same Inspector parameters for selection as Sphere casting [here](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Sphere-Casting). This is because sphere casting is the selection method for squad except with a public boolean "Squad enabled" to turn it on.
 
 For SQUAD Menu:
+
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
 Prefab Text | PrefabText | Text for object words 
