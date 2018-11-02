@@ -20,7 +20,7 @@ Symposium on 3D User Interfaces (3DUI ‘07), IEEE, 117–124.
 
 **Use by manually attaching**
 
-To manually attach the Depth Ray to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the Depth Ray to the Camerarig VR components if the auto-attach fails:
 * Drag onto Depth Ray script:
     * left and right VR controllers onto left and right controller
 
