@@ -26,7 +26,7 @@ To manually attach the GoGo to the Camerarig VR components if the auto-attach fa
     * The controller model in the scene under the controller onto the Model
 * Drag onto the GrabObject script:
     * The relevant controller onto the "Tracked Obj"
-* Set left and right hand in GoGo Controller to left and right VR Controllers
+* Drag left and right hand in GoGo Controller to left and right VR Controllers
 ***
 
 **Inspector parameters**
