@@ -37,7 +37,7 @@ Transparency | 0.5 | The level of transparency the cone volume is
 The Colour | Black | The colour of the cone volume
 
 
-For Flashlight Selection Script 
+For Flashlight Selection Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
