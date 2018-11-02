@@ -17,30 +17,38 @@ Mine, M. (1997). “ISAAC: A Meta-CAD System for Virtual Environments.” Comput
 **Use by manually attaching**
 
 To manually attach the Scaled World Grab to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto Scaled World Grab script:
+    * Left and Right VR Controllers onto Left and Right Controller
+    * Camera eye onto camera head
+    * Camera right onto camera rig
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For Scaled World Grab Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Intractable Layer | PickableObject | The layers that the technique can interact with
+Interaction Type | Selection | When set to manipulation Scaled world grab can move objects via parenting. When pure selection it will just send an event that it has selected and place the object into a public variable.
+Controller Picked | Right_Controller | The controller the technique uses
+Selected Object | None | Object selected by technique 
+
+For Controller Collider Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+Scaled World Grab | None | The Scaled world grab script, this will be set up on run time.
+Selected Object() | Empty | Invoked when object is selected
+Dropped Object() | Empty | Invoked when object is Dropped
+Hovered() | Empty | Event Invoked when an object is hovered over
+UnHovered() | Empty | Event Invoked when an object ceases being hovered over
+Scale Selected | None | Object selected in scale mode
 
 ***
 
-**Class methods**
-
-***
-
-**Test scenes**
-
-***
-
-**Example scenes**
+**Test/Example scenes**
 
 Major example scene under:
 * Assets/
