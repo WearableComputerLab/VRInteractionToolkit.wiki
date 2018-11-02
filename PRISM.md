@@ -13,8 +13,8 @@ S. Frees, G. Kessler and E. Kay, "PRISM interaction for enhancing control in imm
 **Use by manually attaching**
 
 To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto PRISM Movement script:
+    * Relevant controller onto tracked Obj
 
 ***
 
@@ -24,7 +24,15 @@ For x Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Colliding Object | None | Object that PRISM hand is hovered over
+Object In Hand | None | Object that PRISM hand is currently holding
+Min S | 0.001 | Minimum velocity before object wont move
+Scaled Constant | 0.5 | Minimum velocity before object enters scaled mode
+MaxS | 2 | Velocity at which PRISM recovers distance from scaling
+Selected Object() | Empty | Event Invoked when an object is selected
+Hovered() | Empty |  Event Invoked when an object is hovered over
+UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
 ***
 
@@ -36,4 +44,4 @@ One | Two | Three
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/PRISMMovementExample
