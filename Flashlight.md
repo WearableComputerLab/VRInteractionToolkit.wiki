@@ -19,7 +19,7 @@ Graphics 18(4): 499–506.
 
 **Use by manually attaching**
 
-To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the Flashlight to the Camerarig VR components if the auto-attach fails for each hand:
 * Drag onto x script:
     * blah
 
