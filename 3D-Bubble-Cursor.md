@@ -41,11 +41,7 @@ One | Two | Three
 
 ***
 
-**Test scenes**
-
-***
-
-**Example scenes**
+**Test/Example scenes**
 
 A 2D mouse-only version of the bubble cursor implementation which I made as a prototype before implementing the 3D Bubble Cursor in VR.
 * 3D Bubble Cursor/Scenes/2DBubbleCursorMouseOnly
