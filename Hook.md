@@ -32,11 +32,7 @@ One | Two | Three
 
 ***
 
-**Test scenes**
-
-***
-
-**Example scenes**
+**Test/Example scenes**
 
 Major example scene under:
 * Assets/
