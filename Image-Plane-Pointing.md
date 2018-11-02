@@ -20,7 +20,7 @@ Symposium on Interactive 3D Graphics (I3D ‘97), 39–44
 
 StickyHand:
 
-To manually attach the Image Plane Pointing to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the Image Plane Pointing to the Camerarig VR components if the auto-attach fails:
 
 * Drag onto ImagePlane_Stickyhand script:
     * Camera eye onto Camera Head
