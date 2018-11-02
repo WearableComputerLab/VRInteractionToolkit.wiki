@@ -23,8 +23,8 @@ Olwal, Alex & Feiner, Steven. (2012). The Flexible Pointer: An Interaction Techn
 **Use by manually attaching**
 
 To manually attach the Flexible Pointer to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto Flexible Pointer script:
+    * Drag Left and Right VR Controllers onto Tracked Obj L and R
 
 ***
 
