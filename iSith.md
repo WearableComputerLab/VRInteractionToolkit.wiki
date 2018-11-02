@@ -42,10 +42,6 @@ UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
 ***
 
-**Class methods**
-
-***
-
 **Test/Example scenes**
 
 Major example scene under:
