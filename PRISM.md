@@ -15,7 +15,6 @@ S. Frees, G. Kessler and E. Kay, "PRISM interaction for enhancing control in imm
 To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
 * Drag onto PRISM Movement script:
     * Relevant controller onto tracked Obj
-
 ***
 
 **Inspector parameters**
