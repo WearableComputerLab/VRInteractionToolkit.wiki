@@ -45,5 +45,6 @@ To manually attach the GoGo to the Camerarig VR components if the auto-attach fa
 
 Basic test scene with a couple of objects and technique under: 
 * Assets/GoGo/Scenes
+
 Major example scene under: 
 * Assets/Technique Example Scenes/Scenes/GoGoexample
