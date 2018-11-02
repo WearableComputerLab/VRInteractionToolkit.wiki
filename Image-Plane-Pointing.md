@@ -18,19 +18,55 @@ Symposium on Interactive 3D Graphics (I3D ‘97), 39–44
 
 **Use by manually attaching**
 
+StickyHand:
+
 To manually attach the Image Plane Pointing to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+
+* Drag onto ImagePlane_Stickyhand script:
+    * Camera eye onto Camera Head
+    * Camera Rig onto Camera Rig
+    * Right VR controller onto Right controller
+    * Left VR controller onto Left controller
+
+Framing Hands:
+
+To manually attach the Image Plane Pointing to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto ImagePlane_Framinghand script:
+    * Camera eye onto Camera Head
+    * Camera Rig onto Camera Rig
+    * Right VR controller onto Right controller
+    * Left VR controller onto Left controller
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For Stickyhand ImagePlane_StickyHand Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Last Selected Object | None | The last selected object by stickyhand
+Currently Pointing At | None | The object hovered by the stickyhand
+Laser Prefab | InvisLaser | Laser showing where stickyhand is aiming
+SelectedObject | None | Currently selected object
+Selected Object() | Empty | Invoked when object is selected
+Dropped Object() | Empty | Invoked when object is Dropped
+Hovered() | Empty | Event Invoked when an object is hovered over
+UnHovered() | Empty | Event Invoked when an object ceases being hovered over
+
+For Stickyhand ImagePlane_FramingHands Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Currently Pointing At | None | The object hovered by the framing hands
+Selected Object() | Empty | Invoked when object is selected
+Hovered() | Empty | Event Invoked when an object is hovered over
+UnHovered() | Empty | Event Invoked when an object ceases being hovered over
+Point of Interaction | InteractionPoint | Shows a dot in between the hands that i the interaction point
+Laser Prefab | InvisLaser | Laser showing where framinghand is aiming
+Last Selected Object | None | The last selected object by framinghand 
 
 ***
 
