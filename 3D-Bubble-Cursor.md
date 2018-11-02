@@ -24,6 +24,7 @@ To manually attach the 3D Bubble Cursor to the Camerarig VR components if the au
 **Inspector parameters**
 
 For x Script:
+
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
 One | Two | Three
