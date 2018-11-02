@@ -15,19 +15,21 @@ Refinement.” Proceedings of the 2011 IEEE Symposium on 3D User Interfaces (3DU
 
 ***
 
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
-
-***
-
 **Use by manually attaching**
+
+To manually attach the Sphere Casting to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto x script:
+    * blah
 
 ***
 
 **Inspector parameters**
+
+For x Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+One | Two | Three
 
 ***
 
@@ -40,3 +42,6 @@ _OCULUS:_
 ***
 
 **Example scenes**
+
+Major example scene under:
+* Assets/
