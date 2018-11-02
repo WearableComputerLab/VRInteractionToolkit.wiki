@@ -17,18 +17,30 @@ Kopper, R., F. Bacim, and D. Bowman (2011). “Rapid and Accurate 3D Selection b
 **Use by manually attaching**
 
 To manually attach the Expand to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto Sphere Casting Exp script:
+    * Left and Right VR Controllers onto Left and Right Controller
+* Drag onto Expand Menu Script:
+    * Drag Camera eye onto Camera Head
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For Sphere Casting Exp Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Laser Prefab | Laser | Laser projected out of controller
+Interaction Type | Selection | When set to manipulation Sphere casting Exp can move objects via parenting. When pure selection it will just send an event that it has selected and place the object into a public variable.
+Controller Picked | Right_Controller | The controller this technique uses
+
+For EXPAND Menu:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+Panel | menuPanel | The expand menu
+Selected Material | ItemPickupOutline | Outlines an object with this on selection
+
 
 ***
 
@@ -39,4 +51,4 @@ One | Two | Three
 
 **Test/Example scenes**
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/EXPANDExample
