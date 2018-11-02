@@ -12,8 +12,8 @@ Virginia. Polytechnic Institute and State University, Blacksburg, VA, USA.
 **Use by manually attaching**
 
 To manually attach the Serial Selection Mode to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto Serial Selection Mode script:
+    * Left and Right VR Controllers onto Left and Right Controller
 
 ***
 
@@ -23,15 +23,7 @@ For x Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
-
-***
-
-**Class methods**
-
-***
-
-**Test/Example scenes**
-
-Major example scene under:
-* Assets/
+Intractable Layer | PickableObject | The layers that the technique can interact with
+Laser Prefab  | Laser | Laser projecting from controller
+Controller Picked | Right_Controller | The controller the technique uses
+Selected Object() | Empty | Invoked when object is selected
