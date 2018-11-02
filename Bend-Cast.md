@@ -20,18 +20,26 @@ Real-Time Contextual Analysis.” Proceedings of the 2013 IEEE Symposium on 3D U
 **Use by manually attaching**
 
 To manually attach the Bend Cast to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto Bend Cast script:
+    * Left and right VR controller onto left and right controller
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For Bendcast Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Interaction Layers | PickableObject | The layers that the technique can interact with
+Set Controller | Right | The controller this technique is for
+Interaction Type | Selection | When selected an object will go into a public variable for the player to use. Currently nothing happens on manipulation.
+Last Selected Object | None | The last object selected
+Currently Pointing At | None | The currently hovered over object
+Laser Prefab | Laser | Representing the laser projected from remote 
+Selected Object() | Empty | Event Invoked when an object is selected
+Hovered() | Empty |  Event Invoked when an object is hovered over
+UnHovered() | Empty |  Event Invoked when an object ceases being hovered over
 
 ***
 
@@ -43,4 +51,4 @@ One | Two | Three
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/BendcastExample
