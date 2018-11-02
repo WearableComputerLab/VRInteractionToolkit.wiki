@@ -9,7 +9,7 @@ Sticky finger allows selection by using an invisible ray cast through the users 
 Framing hands:
 Framing hands utilizes a similar method and illusion to sticky finger except that the user has two controllers. The user can place one controller above the object, and one below as if they are creating a picture frame of the object. Then when they select the object found in that frame is selected.
 
-![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/ImagePlaneSticky.gif)
+![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/ImagePlaneFraming.gif)
 
 **Source paper of the technique:**
 
