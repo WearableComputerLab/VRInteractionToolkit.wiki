@@ -35,10 +35,6 @@ Controller Picked | Right_Controller | The controller that the technique uses
 Hand Prefab | Hand Prefab | Hand that attaches to a selected object
 ***
 
-**Class methods**
-
-***
-
 **Test/Example scenes**
 
 Major example scene under:
