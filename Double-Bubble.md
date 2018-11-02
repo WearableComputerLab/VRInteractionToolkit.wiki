@@ -11,19 +11,21 @@ Doctoral dissertation, Virginia Polytechnic Institute and State University.
 
 ***
 
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
-
-***
-
 **Use by manually attaching**
+
+To manually attach the Double Bubble to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto x script:
+    * blah
 
 ***
 
 **Inspector parameters**
+
+For x Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+One | Two | Three
 
 ***
 
@@ -31,8 +33,6 @@ _OCULUS:_
 
 ***
 
-**Test scenes**
-
-***
-
-**Example scenes**
+**Test/Example scenes**
+Major example scene under:
+* Assets/
