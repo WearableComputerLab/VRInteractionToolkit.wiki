@@ -22,7 +22,7 @@ Olwal, Alex & Feiner, Steven. (2012). The Flexible Pointer: An Interaction Techn
 
 **Use by manually attaching**
 
-To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the Flexible Pointer to the Camerarig VR components if the auto-attach fails for each hand:
 * Drag onto x script:
     * blah
 
