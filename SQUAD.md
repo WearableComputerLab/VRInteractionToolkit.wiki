@@ -13,22 +13,24 @@ Cashion, J., C. Wingrave, and J. LaViola (2012). “Dense and Dynamic 3D Selecti
 **Use by manually attaching**
 
 To manually attach the SQUAD to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto SQUAD script:
+    * Left and Right VR Controllers onto Left and Right Controller
+* Drag onto SQUAD Menu:
+    * Camera Head onto Camera head
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+Uses the same Inspector parameters for selection as Sphere casting [here](https://github.com/WearableComputerLab/VRInteractionToolkit/wiki/Sphere-Casting). This is because sphere casting is the selection method for squad except with a public boolean "Squad enabled" to turn it on.
 
+For SQUAD Menu:
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
-
-***
-
-**Class methods**
+Prefab Text | PrefabText | Text for object words 
+QuadrantMaterial | transparent | Material shown when selecting a quadrant
+Outline Material | ItemPickupOutline | Outlines an object with this on selection
+Triangle Material | TriangleMaterial | Material for quadrant colours 
 
 ***
 
