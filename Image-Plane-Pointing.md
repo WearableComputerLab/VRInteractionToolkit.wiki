@@ -3,9 +3,13 @@
 Image-plane allows a user to simply grab an object ‘out of the air’ as if its right in front of you on a 2D plane even if it is in 3D. There are quite a few variations of this technique. We are implementing “sticky finger” and “Framing hands”.
 Sticky finger:
 Sticky finger allows selection by using an invisible ray cast through the users eye/camera and into the controller (the users finger). By allowing selection like this it gives the illusion that the user is grabbing the object out of the air in 2D.
+
+![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/ImagePlaneSticky.gif)
+
 Framing hands:
 Framing hands utilizes a similar method and illusion to sticky finger except that the user has two controllers. The user can place one controller above the object, and one below as if they are creating a picture frame of the object. Then when they select the object found in that frame is selected.
 
+![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/ImagePlaneSticky.gif)
 
 **Source paper of the technique:**
 
