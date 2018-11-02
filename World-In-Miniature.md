@@ -17,7 +17,7 @@ Miniature.” Proceedings of the 1995 ACM Conference on Human Factors in Computi
 
 **Use by manually attaching**
 
-To manually attach the World In Minature to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the World In Miniature to the Camerarig VR components if the auto-attach fails for each hand:
 * Drag onto x script:
     * blah
 
