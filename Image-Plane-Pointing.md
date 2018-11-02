@@ -13,30 +13,33 @@ Pierce, J., A. Forsberg, M. Conway, S. Hong, R. Zeleznik, and M. Mine (1997). �
 Interaction Techniques in 3D Immersive Environments.” Proceedings of the 1997 ACM
 Symposium on Interactive 3D Graphics (I3D ‘97), 39–44
 
-***
-
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
 
 ***
 
 **Use by manually attaching**
 
+To manually attach the PRISM to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto x script:
+    * blah
+
 ***
 
 **Inspector parameters**
+
+For x Script:
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+One | Two | Three
 
 ***
 
 **Class methods**
 
-***
-
-**Test scenes**
 
 ***
 
-**Example scenes**
+**Test/Example scenes**
+
+Major example scene under:
+* Assets/
