@@ -13,21 +13,20 @@ Original Bubble Cursor
 T. Grossman, R. Balakrishnan. [2005] The bubble cursor: enhancing target acquisition by dynamic resizing of the cursor's activation area
 
 
-***
-
-**Use as prefab**
-
-_HTC VIVE:_
-
-_OCULUS:_
-
-***
-
 **Use by manually attaching**
+
+To manually attach the 3D Bubble Cursor to the Camerarig VR components if the auto-attach fails for each hand:
+* Drag onto x script:
+    * blah
 
 ***
 
 **Inspector parameters**
+
+For x Script:
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+One | Two | Three
 
 ***
 
@@ -47,11 +46,11 @@ _OCULUS:_
 
 **Example scenes**
 
-**2DBubbleCursorMouseOnly**: A 2D mouse-only version of the bubble cursor implementation which I made as a prototype before implementing the 3D Bubble Cursor in VR.
+A 2D mouse-only version of the bubble cursor implementation which I made as a prototype before implementing the 3D Bubble Cursor in VR.
+* 3D Bubble Cursor/Scenes/2DBubbleCursorMouseOnly
 
+y 3D implementation of the bubble cursor, the scene consists of some basic objects simulating a non-dense environment.
+* 3D Bubble Cursor/Scenes/3DBubbleCursorTestScene1
 
-**3DBubbleCursorTestScene1**: My 3D implementation of the bubble cursor, the scene consists of some basic objects simulating a non-dense environment.
-
-
-**3DBubbleCursorTestScene2**: My 3D implementation of the bubble cursor, similar to 3DBubbleCursorTestScene1 the scene consists of some basic objects but instead simulates a more dense environment.
-
+My 3D implementation of the bubble cursor, similar to 3DBubbleCursorTestScene1 the scene consists of some basic objects but instead simulates a more dense environment.
+* 3D Bubble Cursor/Scenes/3DBubbleCursorTestScene2
