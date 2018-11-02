@@ -42,9 +42,6 @@ Hovered() | Empty | Event Invoked when an object is hovered over
 UnHovered() | Empty | Event Invoked when an object ceases being hovered over
 Thickness | 0.002 | Thickness of the depth ray
 
-***
-
-**Class methods**
 
 ***
 
