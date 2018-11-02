@@ -37,6 +37,7 @@ Parameter  |    Default    |    Description
 Arm Length calculator | Off | When on the user can calibrate their arm length in-game by pressing down on the touch pad while 
 Arm Length | 0.66 | When the arm length calculator is off, the arm length is manually set in the inspector.
 Distance from head to chest | 0.3 | GoGo extension is from the chest. This is the manual distance down from the camera head to calculate chest location.
+The Model | Model | The controller model which is a child of the controller to be cloned when GoGo is in use
 Extension variable | 10 | The higher the extension variable the further the GoGo will extend at a full arm extension.
 
 For left and right hand GrabObject
