@@ -16,18 +16,27 @@ T. Grossman, R. Balakrishnan. [2005] The bubble cursor: enhancing target acquisi
 **Use by manually attaching**
 
 To manually attach the 3D Bubble Cursor to the Camerarig VR components if the auto-attach fails for each hand:
-* Drag onto x script:
-    * blah
+* Drag onto Bubble Cursor script:
+    * Controller right onto controller right
+    * Controller left onto controller left
+    * Camera eye onto camera head
 
 ***
 
 **Inspector parameters**
 
-For x Script:
+For Bubble Cursor Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-One | Two | Three
+Intractable Layer | PickableObject | The layers that the technique can interact with
+Interaction Type | Selection | When set to manipulation 3D Bubble Cursor can move objects via parenting. When pure selection it will just send an event that it has selected and place the object into a public variable.
+Currently Hovering | None | Object that the bubble is currently encapsulating
+Selected Object() | Empty | Invoked when object is selected
+Dropped Object() | Empty | Invoked when object is Dropped
+Hovered() | Empty | Event Invoked when an object is hovered over
+UnHovered() | Empty | Event Invoked when an object ceases being hovered over
+Cursor speed | 20 | Speed that cursors depth moves
 
 ***
 
