@@ -37,9 +37,6 @@ One | Two | Three
 
 ***
 
-**Test scenes**
-
-***
 
 **Example scenes**
 
