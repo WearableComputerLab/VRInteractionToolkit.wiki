@@ -18,7 +18,7 @@ on Interactive 3D Graphics (I3D ‘97), 35–38.
 
 **Use by manually attaching**
 
-To manually attach the Fishing Reel to the Camerarig VR components if the auto-attach fails for each hand:
+To manually attach the Fishing Reel to the Camerarig VR components if the auto-attach fails:
 * Drag onto FishingReel script:
     * Left controller onto left controller
     * Right controller onto right controller
