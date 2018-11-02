@@ -42,4 +42,4 @@ Hand Prefab | Hand Prefab | Hand that attaches to a selected object
 **Test/Example scenes**
 
 Major example scene under:
-* Assets/
+* Assets/Technique Example Scenes/Scenes/HomerExample
