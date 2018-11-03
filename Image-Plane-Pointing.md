@@ -50,7 +50,7 @@ For Stickyhand ImagePlane_StickyHand Script:
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
 Interaction Layers | PickableObject | The layers that the technique can interact with
-Last Selected Object | None | The last selected object by stickyhand
+Selected Object | None | The last selected object by stickyhand
 Currently Pointing At | None | The object hovered by the stickyhand
 Laser Prefab | InvisLaser | Laser showing where stickyhand is aiming
 SelectedObject | None | Currently selected object
@@ -70,7 +70,7 @@ Hovered() | Empty | Event Invoked when an object is hovered over
 UnHovered() | Empty | Event Invoked when an object ceases being hovered over
 Point of Interaction | InteractionPoint | Shows a dot in between the hands that i the interaction point
 Laser Prefab | InvisLaser | Laser showing where framinghand is aiming
-Last Selected Object | None | The last selected object by framinghand 
+Selected Object | None | The last selected object by framinghand 
 
 
 ***
