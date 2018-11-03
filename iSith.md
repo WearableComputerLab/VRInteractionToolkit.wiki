@@ -4,6 +4,8 @@ The iSith technique utilises both VR controllers. A laser is projected from each
 
 Objects can then selected or manipulated using the interaction point.
 
+![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/iSithGif.gif)
+
 **Source paper of the technique:**
 
 Wyss, H., R. Blach, and M. Bues (2006). “iSith-Intersection-Based Spatial Interaction for Two Hands.”
