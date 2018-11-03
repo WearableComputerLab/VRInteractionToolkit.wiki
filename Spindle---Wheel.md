@@ -11,6 +11,8 @@ The Spindle + Wheel has the same functionality as the Spindle except it allows y
 3. By changing the distance between the controllers while holding the object you can scale and change the size of the object.
 4. Rotate an objects pitch by twisting your dominate hand.
 
+![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/SpindleAndWheel.gif)
+
 **Source paper of the technique:**
 
 Cho, I., and Z. Wartell (2015). “Evaluation of a Bimanual Simultaneous 7DOF Interaction Technique in
