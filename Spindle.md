@@ -8,6 +8,8 @@ This technique simulates a virtual spindle controlled using two of the VR contro
 2. Rotating the yaw and roll of the object by rotating the hands relative to eachother
 3. By changing the distance between the controllers while holding the object you can scale and change the size of the object.
 
+![](https://github.com/WearableComputerLab/VRInteractionToolkit/blob/master/ImagesForWiki/Spindle.gif)
+
 **Source paper(s) of the technique:**
 
 Mapes, D., and J. Moshell (1995). “A Two-Handed Interface for Object Manipulation in Virtual
