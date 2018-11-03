@@ -33,6 +33,11 @@ Laser Prefab | Laser | The laser projected out of the controller
 Intractable Layer | PickableObject | The layers that the technique can interact with
 Controller Picked | Right_Controller | The controller that the technique uses
 Hand Prefab | Hand Prefab | Hand that attaches to a selected object
+Selected Object | None | The currently selected object
+Selected Object() | Empty | Invoked when object is selected
+Dropped Object() | Empty | Invoked when object is Dropped
+Hovered() | Empty | Event Invoked when an object is hovered over
+UnHovered() | Empty | Event Invoked when an object ceases being hovered over
 ***
 
 **Test/Example scenes**
