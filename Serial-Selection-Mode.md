@@ -19,7 +19,7 @@ To manually attach the Serial Selection Mode to the Camerarig VR components if t
 
 **Inspector parameters**
 
-For x Script:
+For Serial Selection Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
