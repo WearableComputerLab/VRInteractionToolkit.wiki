@@ -25,12 +25,6 @@ To manually attach the iSith to the Camerarig VR components if the auto-attach f
 
 **Inspector parameters**
 
-For ISithController Script:
-
-Parameter  |    Default    |    Description
------------| ------------- | ---------------
-SelectionController | Right Controller | Controller used for selection
-
 For ISithGrabObject Script:
 
 Parameter  |    Default    |    Description
