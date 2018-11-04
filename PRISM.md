@@ -20,7 +20,7 @@ To manually attach the PRISM to the Camerarig VR components if the auto-attach f
 
 **Inspector parameters**
 
-For x Script:
+For PRISM Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
