@@ -27,7 +27,7 @@ To manually attach the Fishing Reel to the Camerarig VR components if the auto-a
 
 **Inspector parameters**
 
-For x Script:
+For Fishing Reel Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
