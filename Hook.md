@@ -22,7 +22,7 @@ To manually attach the Hook to the Camerarig VR components if the auto-attach fa
 
 **Inspector parameters**
 
-For x Script:
+For Hook Script:
 
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
